@@ -15,7 +15,7 @@ data "aws_ami" "ami" {
 data "aws_security_group" "selected" {
   filter {
     name   = "group-name"
-    values = ["allow-all"]
+    values = ["Allow-All"]
   }
 }
 
